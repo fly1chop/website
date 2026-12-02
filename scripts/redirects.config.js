@@ -19,4 +19,5 @@ module.exports = {
   '/bridgemun_en': '/capstone/bridgemun_en',
   '/contactUs': '/contact-us',
   '/fall': '/courses/fall',
+  '/tinytale': '/sprint/tinytale',
 };
