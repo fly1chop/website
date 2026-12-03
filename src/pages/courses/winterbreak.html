@@ -20,18 +20,17 @@
     <main class="relative min-h-[calc(100vh-188px)] overflow-x-clip">
       <div
         class="flex h-16 w-full items-end bg-[linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.7)),url(../../assets/img/splash-2.png)] bg-cover bg-center bg-no-repeat sm:h-40"></div>
-      <div id="courses-sub-menu" class="border-in sticky top-0 z-10 w-full border-b border-neutral-300/60 bg-white">
+      <div
+        id="courses-sub-menu"
+        class="border-in sticky top-0 z-10 w-full border-b border-neutral-300/60 bg-white">
         <!-- insert courses sub-menus -->
       </div>
       <div
         class="relative mx-auto mt-12 mb-28 flex size-full max-w-7xl flex-col items-center gap-12 px-4 md:mt-20 md:gap-14 lg:px-12">
         <div class="space-y-3 text-center sm:space-y-6">
-          <h2 class="text-2xl font-semibold sm:text-4xl">2025 겨울방학 특강</h2>
-          <p class="pb-4 text-xl font-medium text-zinc-500">수업 기간: 25.12 - 26.01</p>
-          <a
-            href="/src/assets/pdf/2025-winterbreak-schedule.pdf"
-            target="_blank"
-            class="btn white large">
+          <h2 class="text-2xl font-semibold sm:text-4xl">2026 겨울방학 특강</h2>
+          <p class="pb-4 text-xl font-medium text-zinc-500">수업 기간: 26.12.14 ~ 27.01.10</p>
+          <a href="/src/assets/pdf/2026-winterbreak.pdf" target="_blank" class="btn white large">
             <span>시간표 다운로드</span>
             <span class="heroicons--arrow-up-right-20-solid mt-0.5"></span>
           </a>
@@ -60,62 +59,38 @@
               <li class="me-2" role="presentation">
                 <button
                   class="inline-block cursor-pointer rounded-t-xs border-b p-2 text-xs text-nowrap sm:p-4 sm:text-base"
-                  id="competition-1-tab"
-                  data-tabs-target="#competition-1"
+                  id="competition-tab"
+                  data-tabs-target="#competition"
                   type="button"
                   role="tab"
-                  aria-controls="competition-1"
+                  aria-controls="competition"
                   aria-selected="false">
-                  26년 상반기 로보틱스 대회 준비반
+                  코딩 & 로직 대회 준비반
                 </button>
               </li>
               <li class="me-2" role="presentation">
                 <button
                   class="inline-block cursor-pointer rounded-t-xs border-b p-2 text-xs text-nowrap sm:p-4 sm:text-base"
-                  id="competition-2-tab"
-                  data-tabs-target="#competition-2"
+                  id="coding-tab"
+                  data-tabs-target="#coding"
                   type="button"
                   role="tab"
-                  aria-controls="competition-2"
+                  aria-controls="coding"
                   aria-selected="false">
-                  26년 상반기 코딩 | 로봇 대회 준비반
-                </button>
-              </li>
-              <li role="presentation">
-                <button
-                  class="inline-block cursor-pointer rounded-t-xs border-b p-2 text-xs text-nowrap sm:p-4 sm:text-base"
-                  id="coding-1-tab"
-                  data-tabs-target="#coding-1"
-                  type="button"
-                  role="tab"
-                  aria-controls="coding-1"
-                  aria-selected="false">
-                  코딩 특강 - 평일 
-                </button>
-              </li>
-              <li role="presentation">
-                <button
-                  class="inline-block cursor-pointer rounded-t-xs border-b p-2 text-xs text-nowrap sm:p-4 sm:text-base"
-                  id="coding-2-tab"
-                  data-tabs-target="#coding-2"
-                  type="button"
-                  role="tab"
-                  aria-controls="coding-2"
-                  aria-selected="false">
-                  코딩 특강 - 주말
+                  코딩 특강 & 정규반
                 </button>
               </li>
             </ul>
           </div>
           <div id="default-tab-content">
-            <!-- 로보틱스 특강 -->
+            <!-- 로보틱스 과정 -->
             <div
               class="mt-6 hidden w-full space-y-6 overflow-hidden rounded-xs"
               id="robotics"
               role="tabpanel"
               aria-labelledby="robotics-tab">
               <div class="overflow-x-auto">
-                <h3 class="py-3 text-lg font-medium">기간: 25년 12월 15일 ~ 26년 1월 11일</h3>
+                <p class="pb-4 text-2xl font-medium">로보틱스 집중 과정</p>
                 <table
                   class="w-full border-collapse rounded-xs bg-zinc-50 text-center text-sm sm:text-lg">
                   <thead class="bg-zinc-800 text-zinc-50">
@@ -123,7 +98,7 @@
                       <th
                         scope="col"
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        과정명
+                        Subject
                       </th>
                       <th
                         scope="col"
@@ -133,7 +108,7 @@
                       <th
                         scope="col"
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        수업시간 (주 2회 ~ 5회)
+                        수업 시간 (주 2~4회)
                       </th>
                     </tr>
                   </thead>
@@ -150,14 +125,16 @@
                       </td>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        월~금, 오전 10 - 12시 or 낮 1 - 3시
+                        월-목
+                        <br />
+                        오전 10~12시 | 오후 1~3시
                       </td>
                     </tr>
                     <tr class="odd:bg-white even:bg-zinc-50">
                       <th
                         scope="row"
                         class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        Vex V5
+                        VEX V5
                       </th>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
@@ -165,14 +142,16 @@
                       </td>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        월~금, 오전 10 - 12시 or 오후 5 - 7시
+                        월-목
+                        <br />
+                        오전 10~12시 | 오후 3~5시
                       </td>
                     </tr>
                     <tr class="odd:bg-white even:bg-zinc-50">
                       <th
                         scope="row"
                         class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        아두이노 프로젝트
+                        아두이노 프로젝트(Makers)
                       </th>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
@@ -180,22 +159,16 @@
                       </td>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        월~금, 낮 1 - 3시, 오후 5 - 7시
+                        월-목
+                        <br />
+                        오후 1~3시 | 오후 5~7시
                       </td>
                     </tr>
                   </tbody>
                 </table>
-                <p class="py-3">* Arduino: 작은 컴퓨터로 전자 부품을 제어하고 간단한 기기를 만들 수 있는 소형 마이크로컨트롤러 보드</p>
               </div>
-            </div>
-
-            <!-- 26년 상반기 로보틱스 대회 준비반 tab -->
-            <div
-              class="mt-6 hidden space-y-6 rounded-xs"
-              id="competition-1"
-              role="tabpanel"
-              aria-labelledby="competition-1-tab">
               <div class="overflow-x-auto">
+                <p class="pb-4 text-2xl font-medium">27년 상반기 로보틱스·발명 대회 준비반</p>
                 <table
                   class="w-full border-collapse rounded-xs bg-zinc-50 text-center text-sm sm:text-lg">
                   <thead class="bg-zinc-800 text-zinc-50">
@@ -203,7 +176,7 @@
                       <th
                         scope="col"
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        과정명
+                        Subject
                       </th>
                       <th
                         scope="col"
@@ -213,7 +186,7 @@
                       <th
                         scope="col"
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        대회 타임라인
+                        대회 주요 일정
                       </th>
                     </tr>
                   </thead>
@@ -222,15 +195,15 @@
                       <th
                         scope="row"
                         class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        로보컵 (RoboCup)
+                        창의발명경진대회
                       </th>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G1 ~ G10
+                        G2 - G8
                       </td>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        26년 2월 초 대회 진행
+                        27년 1월 대회 제출 마감
                       </td>
                     </tr>
                     <tr class="odd:bg-white even:bg-zinc-50">
@@ -241,46 +214,41 @@
                       </th>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G4 ~ G11
+                        G4 - G11
                       </td>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        26년 3월 ~ 4월 대회 접수 및 제출 마감
+                        27년 3월 대회 제출 마감
                       </td>
                     </tr>
                     <tr class="odd:bg-white even:bg-zinc-50">
                       <th
                         scope="row"
                         class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        과학 발명품 경진대회
+                        전국학생과학발명품경진대회
                       </th>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G4 ~ G9
+                        G1 - G9
                       </td>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        26년 4월 ~ 5월
+                        27년 4~5월 지역 예선 예정
                       </td>
                     </tr>
                   </tbody>
                 </table>
-                <ul class="py-4 space-y-2">
-                  <li class="list-disc ml-6 font-medium text-flamingo-400"> 2/25 (크리스마스), 1/1 (신정)은 휴강입니다.</li>
-                  <li class="list-disc ml-6">로보틱스 수업은 개별 진도로 수업 중간 조인이 가능합니다.</li>
-                  <li class="list-disc ml-6">대회 준비반 수업 시간은 개별 문의 부탁드립니다. (02-2138-1682).</li>
-                </ul>
               </div>
             </div>
 
-            <!-- 26년 상반기 코딩 | 로직 대회 준비반 -->
+            <!-- 대회준비반 tab -->
             <div
               class="mt-6 hidden space-y-6 rounded-xs"
-              id="competition-2"
+              id="competition"
               role="tabpanel"
-              aria-labelledby="competition-2-tab">
+              aria-labelledby="competition-tab">
               <div class="overflow-x-auto">
-                <h3 class="py-3 text-lg font-medium"><span class="pr-3">초등 | 중등</span> 기간: 25년 12월 15일 ~ 26년 1월 11일</h3>
+                <p class="pb-4 text-2xl font-medium">초·중등부</p>
                 <table
                   class="w-full border-collapse rounded-xs bg-zinc-50 text-center text-sm sm:text-lg">
                   <thead class="bg-zinc-800 text-zinc-50">
@@ -288,7 +256,7 @@
                       <th
                         scope="col"
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        과정명
+                        Subject
                       </th>
                       <th
                         scope="col"
@@ -298,26 +266,11 @@
                       <th
                         scope="col"
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        수업시간
+                        수업 시간 (주 2회)
                       </th>
                     </tr>
                   </thead>
                   <tbody class="border border-neutral-300/60">
-                    <tr class="odd:bg-white even:bg-zinc-50">
-                      <th
-                        scope="row"
-                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        MIT 스크래치 올림피아드
-                      </th>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G2 ~ G4
-                      </td>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        월,수 오후 3~5시
-                      </td>
-                    </tr>
                     <tr class="odd:bg-white even:bg-zinc-50">
                       <th
                         scope="row"
@@ -326,34 +279,54 @@
                       </th>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G4 ~ G6
+                        G4 - G6
                       </td>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        화,금 오후 5~7시
+                        화, 목
+                        <br />
+                        5~7pm | 토, 일 12~2pm
                       </td>
                     </tr>
                     <tr class="odd:bg-white even:bg-zinc-50">
                       <th
                         scope="row"
                         class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        ILO, 국제 로직 올림피아드 [스탠퍼드 대학교 주관]
+                        ILO 국제 로직 올림피아드 Jr.
+                        <br />
+                        [스탠퍼드대학교 주관]
                       </th>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G6 ~ G8
+                        G6 - G8
                       </td>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        토,일 낮 1~3시
+                        월, 수
+                        <br />
+                        5~7pm | 토, 일 2~4pm
+                      </td>
+                    </tr>
+                    <tr class="odd:bg-white even:bg-zinc-50">
+                      <th
+                        scope="row"
+                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
+                        한국코드페어 / 테크노베이션
+                      </th>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        G5 - G8
+                      </td>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        상담 후 등록 가능 | 고등부 별도 모집
                       </td>
                     </tr>
                   </tbody>
                 </table>
               </div>
-
               <div class="overflow-x-auto">
-                <h3 class="py-3 text-lg font-medium"><span class="pr-3">고등부</span> 기간: 25년 12월 15일 ~ 26년 1월 11일</h3>
+                <p class="pb-4 text-2xl font-medium">고등부</p>
                 <table
                   class="w-full border-collapse rounded-xs bg-zinc-50 text-center text-sm sm:text-lg">
                   <thead class="bg-zinc-800 text-zinc-50">
@@ -361,7 +334,7 @@
                       <th
                         scope="col"
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        과정명
+                        Subject
                       </th>
                       <th
                         scope="col"
@@ -371,7 +344,7 @@
                       <th
                         scope="col"
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        수업시간
+                        수업 시간 (주 2회)
                       </th>
                     </tr>
                   </thead>
@@ -380,30 +353,34 @@
                       <th
                         scope="row"
                         class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        ILO, 국제 로직 올림피아드 [스탠퍼드 대학교 주관]
+                        ILO 국제 로직 올림피아드 Sr.
                       </th>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G9 ~ G11
+                        G9 - G11
                       </td>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        토,일 오전 10 - 1시 or 오후 4 - 7시
+                        월, 수
+                        <br />
+                        7~10pm | 토, 일 1~4pm
                       </td>
                     </tr>
                     <tr class="odd:bg-white even:bg-zinc-50">
                       <th
                         scope="row"
                         class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        UPENN Data Science [유펜 와튼 스쿨 주관]
+                        Wharton Data Science
+                        <br />
+                        [유펜 와튼스쿨 주관]
                       </th>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G9 ~ G11
+                        G9 - G11
                       </td>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        토,일 낮 1~4시
+                        토 1~4pm & 일 4~7pm
                       </td>
                     </tr>
                     <tr class="odd:bg-white even:bg-zinc-50">
@@ -414,218 +391,150 @@
                       </th>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G9 ~ G11
+                        G9 - G11
+                      </td>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        토 4~7pm & 일 1~4pm
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- 코딩 정규반 -->
+            <div
+              class="mt-6 hidden space-y-6 rounded-xs"
+              id="coding"
+              role="tabpanel"
+              aria-labelledby="coding-tab">
+              <div class="overflow-x-auto">
+                <table
+                  class="w-full border-collapse rounded-xs bg-zinc-50 text-center text-sm sm:text-lg">
+                  <thead class="bg-zinc-800 text-zinc-50">
+                    <tr>
+                      <th
+                        scope="col"
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        Subject
+                      </th>
+                      <th
+                        scope="col"
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        Grade
+                      </th>
+                      <th
+                        scope="col"
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        수업 시간 (주 2회)
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody class="border border-neutral-300/60">
+                    <tr class="odd:bg-white even:bg-zinc-50">
+                      <th
+                        scope="row"
+                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
+                        AP CSP 개념
+                      </th>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        G9 - G10
+                      </td>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        월, 수 10am~1pm | 토, 일 1~4pm
+                      </td>
+                    </tr>
+                    <tr class="odd:bg-white even:bg-zinc-50">
+                      <th
+                        scope="row"
+                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
+                        AP CSA 개념 [Java]
+                      </th>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        G10 - G11
+                      </td>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        화, 목 10am~1pm | 토, 일 10am~1pm
+                      </td>
+                    </tr>
+                    <tr class="odd:bg-white even:bg-zinc-50">
+                      <th
+                        scope="row"
+                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
+                        Python Jr.
+                      </th>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        G5 - G8
+                      </td>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        월, 수 1~3pm | 화, 목 오후 3~5시
+                      </td>
+                    </tr>
+                    <tr class="odd:bg-white even:bg-zinc-50">
+                      <th
+                        scope="row"
+                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
+                        Python Sr.
+                      </th>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        G8 - G11
+                      </td>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        화, 목 7~9pm | 토, 일 오후 1~3시
+                      </td>
+                    </tr>
+                    <tr class="odd:bg-white even:bg-zinc-50">
+                      <th
+                        scope="row"
+                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
+                        Data Science [AI 기초]
+                      </th>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        G9 - G11
+                      </td>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        월, 수 7~9pm | 화, 목 오후 3~5시
+                      </td>
+                    </tr>
+                    <tr class="odd:bg-white even:bg-zinc-50">
+                      <th
+                        scope="row"
+                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
+                        AI 활용 프로젝트
+                      </th>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        G5 - G8
+                      </td>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        화, 목 7~9pm | 토, 일 오후 1~3시
+                      </td>
+                    </tr>
+                    <tr class="odd:bg-white even:bg-zinc-50">
+                      <th
+                        scope="row"
+                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
+                        게임 개발 | 앱 개발
+                      </th>
+                      <td
+                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
+                        G6 - G11
                       </td>
                       <td
                         class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
                         개별 문의
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-                <ul class="py-4 space-y-2">
-                  <li class="list-disc ml-6"><p>코딩 수업은 그룹 수업으로, 중간 합류 시 개별 보강이 필요합니다.</p></li>
-                  <li class="list-disc ml-6"><p>반 별 개강 일정이 다르므로, 수업 등록 전 문의 바랍니다. (02-540-1628)</p></li>
-                </ul>
-              </div>
-            </div>
-
-            <!-- 코딩 특강 (평일반) -->
-            <div
-              class="mt-6 hidden space-y-6 rounded-xs"
-              id="coding-1"
-              role="tabpanel"
-              aria-labelledby="coding-1-tab">
-              <div class="overflow-x-auto">
-                <table
-                  class="w-full border-collapse rounded-xs bg-zinc-50 text-center text-sm sm:text-lg">
-                  <thead class="bg-zinc-800 text-zinc-50">
-                    <tr>
-                      <th
-                        scope="col"
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        과정명
-                      </th>
-                      <th
-                        scope="col"
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        Grade
-                      </th>
-                      <th
-                        scope="col"
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        수업시간
-                      </th>
-                    </tr>
-                  </thead>
-                  <tbody class="border border-neutral-300/60">
-                    <tr class="odd:bg-white even:bg-zinc-50">
-                      <th
-                        scope="row"
-                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        포트폴리오 웹개발
-                      </th>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G6 ~ G9
-                      </td>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        화/금 오후 5~7시
-                      </td>
-                    </tr>
-                    <tr class="odd:bg-white even:bg-zinc-50">
-                      <th
-                        scope="row"
-                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        파이썬 Jr.
-                      </th>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G6 ~ G8
-                      </td>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        월/수 오후 5~7시
-                      </td>
-                    </tr>
-                    <tr class="odd:bg-white even:bg-zinc-50">
-                      <th
-                        scope="row"
-                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        파이썬 Sr.
-                      </th>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G8 ~ G11
-                      </td>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        화/금 오후 7~9시
-                      </td>
-                    </tr>
-                    <tr class="odd:bg-white even:bg-zinc-50">
-                      <th
-                        scope="row"
-                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        AP CSA
-                      </th>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G9 ~ G11
-                      </td>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        화/금 오전 10~12시
-                      </td>
-                    </tr>
-                    <tr class="odd:bg-white even:bg-zinc-50">
-                      <th
-                        scope="row"
-                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        Data Science (AI)
-                      </th>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G9 ~ G11
-                      </td>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        수/금 오후 7~9시
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-
-            <!-- 코딩 특강 (주말반) -->
-            <div
-              class="mt-6 hidden space-y-6 rounded-xs"
-              id="coding-2"
-              role="tabpanel"
-              aria-labelledby="coding-2-tab">
-              <div class="overflow-x-auto">
-                <table
-                  class="w-full border-collapse rounded-xs bg-zinc-50 text-center text-sm sm:text-lg">
-                  <thead class="bg-zinc-800 text-zinc-50">
-                    <tr>
-                      <th
-                        scope="col"
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        과정명
-                      </th>
-                      <th
-                        scope="col"
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        Grade
-                      </th>
-                      <th
-                        scope="col"
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        수업시간
-                      </th>
-                    </tr>
-                  </thead>
-                  <tbody class="border border-neutral-300/60">
-                    <tr class="odd:bg-white even:bg-zinc-50">
-                      <th
-                        scope="row"
-                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        포트폴리오 웹개발
-                      </th>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G6 ~ G9
-                      </td>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        토/일 오후 5~7시
-                      </td>
-                    </tr>
-                    <tr class="odd:bg-white even:bg-zinc-50">
-                      <th
-                        scope="row"
-                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        파이썬 A1
-                      </th>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        학년별 분반
-                      </td>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        토/일 낮 1~3시
-                      </td>
-                    </tr>
-                    <tr class="odd:bg-white even:bg-zinc-50">
-                      <th
-                        scope="row"
-                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        AP CSA
-                      </th>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G9 ~ G11
-                      </td>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        토/일 오전 10~12시
-                      </td>
-                    </tr>
-                    <tr class="odd:bg-white even:bg-zinc-50">
-                      <th
-                        scope="row"
-                        class="border border-neutral-300/60 px-4 py-3 font-medium text-nowrap sm:px-6 sm:py-5">
-                        Data Science (AI)
-                      </th>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        G9 ~ G11
-                      </td>
-                      <td
-                        class="border border-neutral-300/60 px-4 py-3 text-nowrap sm:px-6 sm:py-5">
-                        토/일 오전 10~12시
                       </td>
                     </tr>
                   </tbody>
@@ -734,7 +643,7 @@
     <script type="module" src="/src/assets/js/main.js"></script>
     <script type="module" src="/src/assets/js/courses.js"></script>
     <script>
-        kakaoPixel('3846674915067344801').pageView();
+      kakaoPixel('3846674915067344801').pageView();
     </script>
   </body>
 </html>

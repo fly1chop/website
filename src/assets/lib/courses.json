@@ -1,5 +1,9 @@
 [
   {
+    "name": "겨울방학 특강",
+    "href": "/courses/winterbreak"
+  },
+  {
     "name": "가을학기 정규반",
     "href": "/courses/fall"
   },
@@ -11,11 +15,6 @@
   {
     "name": "2026 여름/가을 대회 트랙",
     "href": "/courses/competitions-2026"
-  },
-  {
-    "name": "겨울방학 특강",
-    "href": "/courses/winterbreak",
-    "hide": true
   },
   {
     "name": "가을학기 정규반",
