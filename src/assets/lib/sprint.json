@@ -1,14 +1,34 @@
 [
   {
-    "category": "ONGOING",
+    "category": "BETWEEN",
     "name": "Bridge Lab",
-    "isApplicationOpen": true,
-    "duration": "2026 Fall ~ [Part 2]",
+    "isApplicationOpen": false,
+    "duration": "To Be Announced",
     "description": "Bridge Lab 프로그램은 학생들이 4-DOF 로봇팔 키트를 조립, 제작하고, 이를 STEM 교육 기회가 부족한 동남아 저소득 지역 학생들에게 전달하는 것을 목표로 합니다. 프로그램의 핵심은 단순한 로봇의 제작과 전달을 넘어, 학생들이 키트의 조립 과정과 작동 원리를 베트남에 위치한 학교와 파트너십으로 현지 학생들에게 교육하며, 기술을 활용한 의미 있는 국제 봉사 활동을 실천하는 것에 있습니다.",
     "image": "bridgelab.png",
     "objectPosition": "left",
     "deliverables": null,
-    "form": "https://forms.gle/7yjMeCnD4URGTtyn8",
     "link": "/sprint/bridgelab"
+  },
+  {
+    "category": "ONGOING",
+    "name": "Project Tiny Tales",
+    "isApplicationOpen": true,
+    "duration": "2026–2027 Spring [Cycle 1]",
+    "description": "Project Tiny Tales 프로그램은 국공립 어린이집과 연계하여 학생들이 생성형 AI를 활용해 스토리와 삽화를 창작하고, 자신만의 그림책을 제작하는 STEM 교육 봉사 프로젝트입니다. 학생들이 완성한 그림책은 실물 도서로 인쇄되어 국공립 어린이집과 연계한 교육 봉사 활동에 활용됩니다. 프로그램의 핵심은 단순한 AI 기술 활용을 넘어, 학생들의 창의적인 아이디어를 실제 교육 콘텐츠로 구현하고, 기술을 활용한 의미 있는 사회공헌 활동을 실천하는 데 있습니다.",
+    "image": "tinytales.png",
+    "objectPosition": "left",
+    "deliverables": null,
+    "link": "/sprint/tinytale"
+  },
+  {
+    "category": "ONGOING",
+    "name": "MewCare",
+    "isApplicationOpen": true,
+    "duration": "2026–2027 Winter [Cycle 1]",
+    "description": "MewCare 프로그램은 약 200여 마리의 고양이를 보호하고 있는 국내 비영리 동물보호단체 사단법인 ‘나비야사랑해’와 협력하여, 학생들이 스마트 사료 배급기를 직접 설계하고 제작하는 겨울방학 2주 집중 프로젝트입니다. 학생들이 제작한 기기는 실제 유기묘 보호소에 도입되며, 고양이 입양 시 입양 가정에도 함께 기증될 예정입니다. 프로그램의 핵심은 단순한 기기 제작을 넘어, 코딩과 엔지니어링 기술을 활용해 유기묘의 돌봄 환경을 개선하고 지속 가능한 사회적 가치를 창출하는 데 있습니다.",
+    "image": "mewcare.png",
+    "objectPosition": "left",
+    "deliverables": null
   }
 ]

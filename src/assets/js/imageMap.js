@@ -59,6 +59,8 @@ export const imageMap = {
   'xr.png': new URL('../img/capstone/xr.png', import.meta.url),
   'zeta3.png': new URL('../img/capstone/zeta3.png', import.meta.url),
   'bridgelab.png': new URL('../img/sprint/bridgelab.png', import.meta.url),
+  'mewcare.png': new URL('../img/sprint/mewcare.png', import.meta.url),
+  'tinytales.png': new URL('../img/sprint/tinytales.png', import.meta.url),
   'cherry.jpg': new URL('../img/youtube/cherry.jpg', import.meta.url),
   'chris.jpg': new URL('../img/youtube/chris.jpg', import.meta.url),
   'mangotango.png': new URL('../img/youtube/mangotango.png', import.meta.url),
