@@ -2,7 +2,7 @@
   {
     "category": "ONGOING",
     "name": "Project Aura",
-    "isApplicationOpen": true,
+    "isApplicationOpen": false,
     "duration": "2026 Summer ~ 2027 Spring",
     "client": "Harvard Arts Festival",
     "description": "Project AURA는 학생들의 창의성과 감정을 중심으로, AI를 창작의 협업 도구로 활용하는 Human-Centered Creative AI 프로젝트입니다. 학생들은 음악, 글쓰기, 시각 예술, 인터랙티브 미디어 등 다양한 분야에서 자신의 아이디어와 표현을 기반으로 AI와 함께 새로운 예술 콘텐츠와 플랫폼을 제작하게 됩니다. Project AURA는 단순히 AI가 결과물을 생성하는 것이 아니라, 인간의 창작 과정을 중심으로 AI가 이를 확장하고 보완하는 collaborative creative process를 탐구하는 것을 목표로 합니다. 완성된 결과물과 플랫폼은 Harvard Arts Festival에서 전시 및 퍼포먼스 형태로 공개될 예정입니다.",
@@ -14,7 +14,7 @@
   {
     "category": "ONGOING",
     "name": "BridgeMUN",
-    "isApplicationOpen": true,
+    "isApplicationOpen": false,
     "duration": "2026 Summer",
     "client": "Apas Camp Lapu-Lapu Middle School",
     "description": "BridgeMUN은 MUN(Model United Nations) 참여 기회가 제한된 학생들도 AI와 함께 글로벌 토론과 국제 이슈를 경험할 수 있도록 설계된 교육 플랫폼입니다. 학생들은 AI Delegate와 토론하며 국가별 입장과 의제를 분석하고, 실제 MUN 방식의 회의를 직접 경험하게 됩니다. 또한 AI Coaching 기능을 통해 발언 구성, 논리 전개, 토론 태도에 대한 피드백을 받으며 비판적 사고력과 글로벌 커뮤니케이션 역량을 키울 수 있습니다. BridgeMUN은 지역과 교육 환경의 한계를 넘어, 더 많은 학생들이 글로벌 학습 경험에 참여할 수 있는 기회를 만드는 것을 목표로 합니다.",

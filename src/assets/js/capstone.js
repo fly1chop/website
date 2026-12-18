@@ -36,16 +36,23 @@ const ongoingHtml = capstone
       </div>
       <p class="leading-7 break-keep whitespace-pre-line">${p.description}</p>
       <div class="flex gap-2 flex-col sm:flex-row">
-          ${
-            p.link
-              ? `
+         ${
+           p.link
+             ? p.isApplicationOpen
+               ? `
             <a href="${p.link}" class="btn white !bg-zinc-800">
             <span>자세히 보기</span>
             <span class="heroicons--arrow-long-right"></span>
           </a>
             `
-              : ''
-          }
+               : `
+            <a href="#" class="btn white !bg-zinc-800 disabled">
+            <span>자세히 보기</span>
+            <span class="heroicons--arrow-long-right"></span>
+          </a>
+            `
+             : ''
+         }
           ${
             p.isContact
               ? `
