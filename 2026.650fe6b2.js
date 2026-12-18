@@ -1,4 +1,4 @@
-var e,t={};t=JSON.parse('[{"name":"2026 여름/가을 대회","href":"/competitions/2026"},{"name":"초등부 대회","href":"/competitions/jr"},{"name":"중·고등부 대회","href":"/competitions/sr"}]');let o=document.getElementById("competitions-sub-menu"),r=`
+var e,t={};t=JSON.parse('[{"name":"2027 상반기 대회","href":"/competitions/2027"},{"name":"초등부 대회","href":"/competitions/jr"},{"name":"중·고등부 대회","href":"/competitions/sr"}]');let o=document.getElementById("competitions-sub-menu"),r=`
   <ul class="mx-auto mt-auto flex h-full max-w-7xl gap-6 overflow-x-auto px-4 text-sm sm:text-base lg:px-12">
     ${((e=t)&&e.__esModule?e.default:e).filter(e=>!e.hide).map(e=>`
         <a
@@ -10,4 +10,4 @@ var e,t={};t=JSON.parse('[{"name":"2026 여름/가을 대회","href":"/competiti
       `).join("")}
   </ul>
 `;o&&(o.innerHTML=r);
-//# sourceMappingURL=2026.8de44d7c.js.map
+//# sourceMappingURL=2026.650fe6b2.js.map
