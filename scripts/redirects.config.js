@@ -20,4 +20,7 @@ module.exports = {
   '/contactUs': '/contact-us',
   '/fall': '/courses/fall',
   '/tinytale': '/sprint/tinytale',
+  '/capstone/agora': 'https://logncoding.vercel.app/capstone/agora',
+  '/capstone/eden': 'https://logncoding.vercel.app/capstone/eden',
+  '/capstone/pulse': 'https://logncoding.vercel.app/capstone/pulse',
 };
